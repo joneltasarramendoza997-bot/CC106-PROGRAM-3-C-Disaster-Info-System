@@ -5,12 +5,11 @@
 Buenavista Disaster Info System is a Laravel application for Barangay Buenavista, Bato, Catanduanes. Residents can browse preparedness guides, checklists, emergency hotlines, evacuation centers, and announcements. Signed-in administrators can create, edit, publish, hide, and delete those records.
 
 ## Group details
-
-| Field | Group information |
-| --- | --- |
-| Program, year, and block | |
-| Members’ full names | |
-
+leader:JONEL T. MENDOZA 
+Members:John clarence D. oval 
+Regine A.Rodriguez 
+phillip john M. anosa
+CC106-BSIS-3C
 ## Requirements
 
 - PHP 8.4.1 or newer with PDO SQLite, OpenSSL, Mbstring, Fileinfo, and XML support. The checked-in dependency versions require PHP 8.4.1 or newer.
